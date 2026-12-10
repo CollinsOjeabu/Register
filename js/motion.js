@@ -144,9 +144,9 @@
   function prepare() {
     observer=new IntersectionObserver(entries=>{for(const entry of entries) if(entry.isIntersecting) play(records.get(entry.target));},{rootMargin:'0px 0px -5% 0px',threshold:.01});
     arm(q('.intro'),'rule'); arm(q('.intro .chapter'),'fade'); arm(q('#intro-title'),'heading'); arm(q('.intro-content>p:not(.note)'),'rise',80); arm(q('.intro-content>.note'),'fade',100);
-    arm(q('#archive>.section-line'),'rule'); arm(q('#archive>.section-line>span:first-child'),'fade'); arm(q('#archive>.section-line>span:nth-child(2)'),'fade',80); arm(q('#archive-title'),'heading'); arm(q('.archive-heading p'),'rise',80);
+    arm(q('#archive>.section-line'),'rule'); arm(q('#archive-title'),'heading'); arm(q('.archive-heading p'),'rise',80);
     all('.archive-grid>.specimen').forEach((el,i)=>arm(el,'card',0,i));
-    arm(q('.closing>.section-line'),'rule'); arm(q('.closing>.section-line>span:first-child'),'fade'); arm(q('.closing>.section-line>span:nth-child(2)'),'fade',80); arm(q('#closing-title'),'heading'); arm(q('.closing-main>.outline-button'),'rise',80);
+    arm(q('.closing>.section-line'),'rule'); arm(q('#closing-title'),'heading'); arm(q('.closing-main>.outline-button'),'rise',80);
     arm(q('.closing-grid'),'rule'); all('.closing-grid>span,.closing-grid>a').forEach((el,i)=>arm(el,'fade',i*60));
     staticPlates();
   }
